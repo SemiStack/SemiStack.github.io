@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VitalMind 隐私政策 · Privacy Policy</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <main>
+    <h1>VitalMind 隐私政策</h1>
+    <p class="meta">生效日期：2026-06-21　更新日期：2026-08-07</p>
+    <p class="notice">VitalMind 不运营自己的服务器，不收集、存储或传输你的个人数据。你的健康数据始终保存在你的设备上。本政策说明当你主动选择连接第三方 AI 服务时，数据如何流动。</p>
+
+    <h2>1. 概述</h2>
+    <p>VitalMind 是一款运行在 iPhone 上的健康数据解释工具。它在你授权后读取 Apple 健康（HealthKit）数据，把睡眠、心率、活动等信息整理成容易理解的身体状态，并在你主动提问时，把整理后的健康摘要交给你自己选择的 AI 模型生成回答。VitalMind 只是数据的中转整理者：请求从设备直接发往你选择的服务商，不经过我们的服务器。</p>
+
+    <h2>2. 我们收集的数据</h2>
+    <p>没有。VitalMind 不收集任何个人数据。我们不运营服务器、统计分析、广告框架或第三方崩溃上报服务，也无法访问你设备上的健康数据、会话内容或 API Key。系统崩溃日志可能由 Apple 在你同意后按其隐私政策提供给开发者，仅用于修复问题。</p>
+
+    <h2>3. 存储在你设备上的数据</h2>
+    <p>以下数据只创建并保存在你的设备本机：</p>
+    <ul>
+      <li>健康数据缓存——授权后从 Apple 健康读取，仅用于 App 内展示和计算</li>
+      <li>Ask AI 会话历史——保存在本机数据库（SQLite）</li>
+      <li>图片附件——你在对话中主动添加的照片</li>
+      <li>API Key——保存在 iOS Keychain</li>
+      <li>偏好设置——人体模型主题、授权记录等</li>
+    </ul>
+    <p>你可以随时在 App 内删除会话和 API Key，或删除 App 移除全部数据。</p>
+
+    <h2>4. 发送给第三方 AI 服务的数据</h2>
+    <p>只有当你在 Ask AI 中主动提问，并确认允许发送健康摘要后，以下内容才会从设备直接发送给你选择的服务商，用于生成回答：</p>
+    <ul>
+      <li>你输入的问题和当前会话上下文</li>
+      <li>你主动添加的图片附件</li>
+      <li>由 App 整理后的健康摘要（不是 HealthKit 原始样本列表）</li>
+    </ul>
+    <p><strong>重要：</strong>数据从设备直达第三方服务商，不经过 VitalMind 服务器，我们看不到、也存不下这些内容。</p>
+    <p>当前支持的云端服务及备案信息：</p>
+    <ul>
+      <li>GLM / 智谱（ChatGLM）——备案号 Beijing-ChatGLM-20230821——<a href="https://open.bigmodel.cn/dev/howuse/privacy">隐私政策</a></li>
+      <li>DeepSeek（Deepseek Chat）——备案号 Beijing-DeepseekChat-202404280016——<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html">隐私政策</a></li>
+      <li>通义千问 / 阿里百炼——备案号 ZheJiang-TongYiQianWen-20230901——服务条款见阿里云官网</li>
+      <li>Kimi（月之暗面）——云端能力保留，备案公示补齐前不对中国发布开放——<a href="https://www.moonshot.cn/privacy">隐私政策</a></li>
+      <li>豆包 / 火山方舟——首版不开放——<a href="https://www.doubao.com/legal/privacy">隐私政策</a></li>
+    </ul>
+    <p>你自行选择服务商，并可以随时在设置中移除其 API Key。各服务商如何处理收到的数据，以其自己的隐私政策为准。</p>
+
+    <h2>5. 健康数据特别说明</h2>
+    <p>我们不会把 Apple 健康数据用于广告或营销，不会出售健康数据，不会提供给数据经纪人，也不会写入任何虚假健康数据。发送给云端模型的永远是整理后的摘要，且每次持续发送都需要你单独授权，可随时在“设置 → 数据与隐私”中撤回。</p>
+
+    <h2>6. 相机与相册</h2>
+    <p>相机仅用于你为 Ask AI 对话拍摄照片；相册写入仅用于你主动保存对话中的图片。这些图片只有在你把它们加入对话时，才会发送给你选择的 AI 服务商。</p>
+
+    <h2>7. 数据保留与删除</h2>
+    <ul>
+      <li>在 Ask AI 中删除单条或全部会话</li>
+      <li>在设置中删除任一服务商的 API Key</li>
+      <li>在“设置 → 数据与隐私”中撤回云端健康摘要授权</li>
+      <li>在 iOS 设置中关闭 Apple 健康授权</li>
+      <li>删除 App 以移除全部本机数据</li>
+    </ul>
+    <p>已发送给第三方服务商的数据，其保留与删除政策请查阅对应服务商的隐私政策。</p>
+
+    <h2>8. 未成年人</h2>
+    <p>VitalMind 面向具备健康数据管理能力的用户。未成年人使用时，应由监护人陪同并确认相关授权。我们不会主动向任何人收集数据，包括未成年人。</p>
+
+    <h2>9. 免责声明</h2>
+    <p>VitalMind 的 AI 输出用于健康信息解释和生活方式参考，不能替代医生的诊断、治疗或急救建议。如有身体不适，请及时就医。</p>
+
+    <h2>10. 政策变更</h2>
+    <p>我们可能不定期更新本政策。更新后会在此页面展示新的生效日期，并同步更新 App 内页面。变更后继续使用 App，即表示接受更新后的政策。</p>
+
+    <h2>11. 联系我们</h2>
+    <p>如对本隐私政策有疑问，或需要查询、删除、反馈隐私相关问题，请联系：<a href="mailto:support@semistack.dev">support@semistack.dev</a>，或访问 <a href="https://github.com/SemiStack/VitalMind">github.com/SemiStack/VitalMind</a>。</p>
+
+    <hr>
+
+    <h1>VitalMind Privacy Policy</h1>
+    <p class="meta">Effective: June 21, 2026 · Last updated: August 7, 2026</p>
+    <p class="notice">VitalMind does not operate its own servers and does not collect, store, or transmit your personal data. Your health data stays on your device. This policy explains how data flows only when you choose to connect third-party AI services.</p>
+
+    <h2>1. Overview</h2>
+    <p>VitalMind is an on-device health interpretation tool for iPhone. With your authorization, it reads Apple Health (HealthKit) data and turns sleep, heart rate, activity, and similar signals into an understandable picture of your body. When you ask a question, VitalMind assembles a health summary and passes it to the AI model you chose to generate an answer. VitalMind only organizes the data: requests travel directly from your device to the provider you selected and never pass through our servers.</p>
+
+    <h2>2. Data We Collect</h2>
+    <p>None. VitalMind collects no personal data. We operate no servers, analytics, advertising frameworks, or third-party crash reporting, and we have no ability to access the health data, conversations, or API keys on your device. Apple may share system crash logs with the developer under its own privacy policy when you have opted in; these are used only to fix problems.</p>
+
+    <h2>3. Data Stored on Your Device</h2>
+    <p>The following data is created and stored only on your device:</p>
+    <ul>
+      <li>Health data cache — read from Apple Health after authorization, used only for in-app display and scoring</li>
+      <li>Ask AI conversation history — stored in a local database (SQLite)</li>
+      <li>Image attachments — photos you add to conversations yourself</li>
+      <li>API keys — stored in the iOS Keychain</li>
+      <li>Preferences — body model theme, consent records, and similar settings</li>
+    </ul>
+    <p>You can delete conversations and API keys inside the app at any time, or remove everything by deleting the app.</p>
+
+    <h2>4. Data Sent to Third-Party AI Providers</h2>
+    <p>Only when you ask a question in Ask AI and confirm that a health summary may be sent does the following travel directly from your device to the provider you selected, in order to generate an answer:</p>
+    <ul>
+      <li>Your question and the current conversation context</li>
+      <li>Image attachments you added yourself</li>
+      <li>A health summary assembled by the app (never a list of raw HealthKit samples)</li>
+    </ul>
+    <p><strong>Important:</strong> data goes straight from your device to the third-party provider. It does not pass through any VitalMind server, and we never see or store it.</p>
+    <p>Cloud providers currently supported, with filing information:</p>
+    <ul>
+      <li>GLM / Zhipu (ChatGLM) — filing no. Beijing-ChatGLM-20230821 — <a href="https://open.bigmodel.cn/dev/howuse/privacy">privacy policy</a></li>
+      <li>DeepSeek (Deepseek Chat) — filing no. Beijing-DeepseekChat-202404280016 — <a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html">privacy policy</a></li>
+      <li>Tongyi Qianwen / Alibaba Cloud Bailian — filing no. ZheJiang-TongYiQianWen-20230901 — terms available on the Alibaba Cloud website</li>
+      <li>Kimi (Moonshot AI) — cloud capability reserved; not offered for the China release until its filing is published — <a href="https://www.moonshot.cn/privacy">privacy policy</a></li>
+      <li>Doubao / Volcano Engine Ark — not available in the first release — <a href="https://www.doubao.com/legal/privacy">privacy policy</a></li>
+    </ul>
+    <p>You choose which provider to use and can remove its API key at any time. How each provider handles the data it receives is governed by that provider's own privacy policy.</p>
+
+    <h2>5. Special Note on Health Data</h2>
+    <p>We never use Apple Health data for advertising or marketing, never sell it, never share it with data brokers, and never write false health data. Only assembled summaries are ever sent to a cloud model, continuous sending always requires your separate consent, and you can revoke it at any time under Settings → Data &amp; Privacy.</p>
+
+    <h2>6. Camera and Photo Library</h2>
+    <p>The camera is used only when you take a photo for an Ask AI conversation; photo library access is used only when you save an image from a conversation. Such images are sent to your chosen AI provider only when you include them in a conversation.</p>
+
+    <h2>7. Data Retention and Deletion</h2>
+    <ul>
+      <li>Delete individual or all conversations in Ask AI</li>
+      <li>Remove any provider's API key in Settings</li>
+      <li>Revoke cloud health-summary consent under Settings → Data &amp; Privacy</li>
+      <li>Turn off Apple Health access in iOS Settings</li>
+      <li>Delete the app to remove all local data</li>
+    </ul>
+    <p>For data already sent to a third-party provider, please refer to that provider's own retention and deletion policy.</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>VitalMind is intended for users capable of managing their own health data. Minors should use the app with a guardian present and have the guardian confirm the relevant authorizations. We do not knowingly collect data from anyone, including children.</p>
+
+    <h2>9. Disclaimer</h2>
+    <p>VitalMind's AI output explains health information and offers lifestyle reference only. It is not a substitute for medical diagnosis, treatment, or emergency advice. If you feel unwell, please consult a doctor promptly.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this policy from time to time. Updates appear on this page with a new effective date and are mirrored inside the app. Continued use of the app after an update means you accept the revised policy.</p>
+
+    <h2>11. Contact Us</h2>
+    <p>If you have questions about this privacy policy, or want to query, delete, or report privacy-related issues, contact us at <a href="mailto:support@semistack.dev">support@semistack.dev</a> or visit <a href="https://github.com/SemiStack/VitalMind">github.com/SemiStack/VitalMind</a>.</p>
+  </main>
+</body>
+</html>
