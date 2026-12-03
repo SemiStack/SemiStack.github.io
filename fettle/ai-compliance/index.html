@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fettle AI 服务与数据说明 · AI Services &amp; Data</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <main>
+    <p><a href="#zh">中文</a> · <a href="#en" lang="en">English</a></p>
+    <section id="zh" lang="zh-CN" aria-labelledby="zh-title">
+      <h1 id="zh-title">Fettle AI 服务与数据说明</h1>
+      <p class="meta">更新日期：2026-12-03</p>
+      <p class="notice">你选择使用哪个 AI 服务。发送问题、会话内容和图片时，它们会交给所选连接；发送 App 整理的 Apple 健康摘要前，另需你的健康摘要授权。请求不经过开发者中转后台。</p>
+
+      <h2>1. 当前服务商与连接方式</h2>
+      <p>可添加的服务商按 App Store 地区显示：中国大陆 App Store 显示豆包、通义千问、DeepSeek 和 Kimi Code；其他地区显示 OpenAI、Anthropic、Google Gemini、OpenRouter、xAI 和 Kimi Code。App 按 App Store 地区判断，不使用定位或 IP 地址；首次打开、尚未取得 App Store 地区时，会暂按设备的系统地区设置显示。当前地区不提供的已有连接会被隐藏、不再收到请求，但不会被删除。</p>
+      <table>
+        <thead><tr><th scope="col">服务商</th><th scope="col">连接方式</th><th scope="col">官方说明</th></tr></thead>
+        <tbody>
+          <tr><td>豆包（火山方舟）</td><td>API Key</td><td><a href="https://www.volcengine.com/docs/6256/64902">隐私</a> · <a href="https://www.volcengine.com/docs/6256/64903">条款</a></td></tr>
+          <tr><td>通义千问（阿里云百炼）</td><td>API Key</td><td><a href="https://help.aliyun.com/zh/model-studio/privacy-notice">隐私</a> · <a href="https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html">条款</a></td></tr>
+          <tr><td>DeepSeek</td><td>API Key</td><td><a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html">隐私</a> · <a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html">条款</a></td></tr>
+          <tr><td>OpenAI</td><td>API Key / 账号授权</td><td><a href="https://openai.com/policies/privacy-policy/">隐私</a> · <a href="https://openai.com/policies/terms-of-use/">条款</a></td></tr>
+          <tr><td>Anthropic</td><td>API Key / 账号授权</td><td><a href="https://www.anthropic.com/legal/privacy">隐私</a> · <a href="https://www.anthropic.com/legal/consumer-terms">条款</a></td></tr>
+          <tr><td>Google Gemini</td><td>API Key</td><td><a href="https://policies.google.com/privacy">隐私</a> · <a href="https://policies.google.com/terms">条款</a></td></tr>
+          <tr><td>OpenRouter</td><td>API Key / 账号授权</td><td><a href="https://openrouter.ai/privacy">隐私</a> · <a href="https://openrouter.ai/terms">条款</a></td></tr>
+          <tr><td>xAI</td><td>API Key / 账号授权</td><td><a href="https://x.ai/legal/privacy-policy">隐私</a> · <a href="https://x.ai/legal/terms-of-service">条款</a></td></tr>
+          <tr><td>Kimi Code</td><td>API Key / 设备码授权</td><td><a href="https://www.kimi.com/user/agreement/userprivacy?version=v2">隐私</a> · <a href="https://www.kimi.com/user/agreement/modeluse?version=v2">条款</a> · <a href="https://www.kimi.com/code/docs/kimi-code/community-guidelines.html">使用规范</a></td></tr>
+        </tbody>
+      </table>
+      <p>可用模型、图片能力、费用、额度和地区限制，以你的账户、套餐和服务商的现行规则为准。API 与订阅账号可能适用不同的数据和使用条款，请同时查看你实际产品的说明。Kimi Code 订阅有个人交互使用规则，开放平台服务适用其独立产品协议。Fettle 不代表这些服务商，也不对它们的备案、批准或全部使用场景作保证。</p>
+      <p>通过 OpenRouter 等聚合服务使用模型时，相应上游模型服务商也会参与处理。使用你配置的代理或自定义地址时，请核对该接收方和适用政策。</p>
+
+      <h2>2. 什么时候会发出请求</h2>
+      <ul>
+        <li>登录授权、凭据续期、加载模型列表和测试连接会联系服务商；模型列表和连接测试不会读取或发送 HealthKit 数据。</li>
+        <li>发送问题时，会提交问题、所需会话上下文和你附上的图片；App 整理的健康摘要还受健康摘要授权控制。</li>
+        <li>选择“始终允许”后，对同一接收连接可持续使用授权；可以在“设置 → AI 数据授权”撤回。</li>
+        <li>允许联网后，可以向 Bing 搜索一般资料、向 Europe PMC 搜索文献，并读取相关网站；AI 根据对话和可用健康摘要生成搜索词，其中可能包含个人信息或健康数值。这些服务会收到相应查询或页面请求，检索内容也可能发给所选 AI。可在“设置 → AI 数据授权 → 重置联网授权”重置选择。</li>
+      </ul>
+      <p>网络请求还会向接收方提供完成连接所需的凭据或账户标识，以及 IP 地址等常规网络信息。服务商对内容的保留、训练用途、处理地点与删除规则由其适用政策决定。</p>
+
+      <h2>3. 本机记录、分享与删除</h2>
+      <p>Fettle 会在本机保存会话、图片、健康相关记录、用量与诊断；API Key 和授权凭据保存在 Keychain。你主动导出或分享时，所选接收方会收到副本。删除本机会话、移除凭据、撤销服务商授权和删除对方已有数据，是需要分别管理的操作。</p>
+      <p>系统备份和你主动保存的副本也需单独管理；卸载后 Keychain 凭据可能仍然存在。完整范围见<a href="../privacy/#zh">隐私政策</a>。</p>
+
+      <h2>4. 回答的用途</h2>
+      <p>AI 回答可能出错、遗漏信息或引用不适用于你的资料。请核对来源。回答仅用于健康信息解释与生活方式参考，不能替代专业诊断、治疗或急救。</p>
+    </section>
+
+    <hr>
+
+    <section id="en" lang="en" aria-labelledby="en-title">
+      <h1 id="en-title">Fettle AI Services &amp; Data</h1>
+      <p class="meta">Last updated: December 3, 2026</p>
+      <p class="notice">You choose the AI service. Submitted questions, conversation content and images go to the selected connection. Health summaries prepared from Apple Health also require your health-summary permission. Requests do not pass through a developer-operated relay.</p>
+
+      <h2>1. Current providers and connection methods</h2>
+      <p>The providers you can add depend on your App Store region: the China mainland App Store shows Doubao, Qwen, DeepSeek and Kimi Code; other regions show OpenAI, Anthropic, Google Gemini, OpenRouter, xAI and Kimi Code. The app uses the App Store region, not your location or IP address; on first launch, before the App Store region is available, the list temporarily follows your device region setting. Existing connections not offered in the current region are hidden and receive no requests, but they are not deleted.</p>
+      <table>
+        <thead><tr><th scope="col">Provider</th><th scope="col">Access</th><th scope="col">Policies</th></tr></thead>
+        <tbody>
+          <tr><td>Doubao (Volcano Engine Ark)</td><td>API Key</td><td><a href="https://www.volcengine.com/docs/6256/64902">Privacy</a> · <a href="https://www.volcengine.com/docs/6256/64903">Terms</a></td></tr>
+          <tr><td>Qwen (Alibaba Cloud Model Studio)</td><td>API Key</td><td><a href="https://help.aliyun.com/zh/model-studio/privacy-notice">Privacy</a> · <a href="https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html">Terms</a></td></tr>
+          <tr><td>DeepSeek</td><td>API Key</td><td><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">Privacy</a> · <a href="https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html">Terms</a></td></tr>
+          <tr><td>OpenAI</td><td>API Key / OAuth</td><td><a href="https://openai.com/policies/privacy-policy/">Privacy</a> · <a href="https://openai.com/policies/terms-of-use/">Terms</a></td></tr>
+          <tr><td>Anthropic</td><td>API Key / OAuth</td><td><a href="https://www.anthropic.com/legal/privacy">Privacy</a> · <a href="https://www.anthropic.com/legal/consumer-terms">Terms</a></td></tr>
+          <tr><td>Google Gemini</td><td>API Key</td><td><a href="https://policies.google.com/privacy">Privacy</a> · <a href="https://policies.google.com/terms">Terms</a></td></tr>
+          <tr><td>OpenRouter</td><td>API Key / OAuth</td><td><a href="https://openrouter.ai/privacy">Privacy</a> · <a href="https://openrouter.ai/terms">Terms</a></td></tr>
+          <tr><td>xAI</td><td>API Key / OAuth</td><td><a href="https://x.ai/legal/privacy-policy">Privacy</a> · <a href="https://x.ai/legal/terms-of-service">Terms</a></td></tr>
+          <tr><td>Kimi Code</td><td>API Key / device code</td><td><a href="https://www.kimi.com/user/agreement/userprivacy?version=v2">Privacy</a> · <a href="https://www.kimi.com/user/agreement/modeluse?version=v2">Terms</a> · <a href="https://www.kimi.com/code/docs/kimi-code/community-guidelines.html">Usage rules</a></td></tr>
+        </tbody>
+      </table>
+      <p>Available models, image support, pricing, quotas and regional restrictions depend on your account, plan and the provider's current rules. API and subscription products may have different data and usage terms; also review the terms for your actual product. Kimi Code subscriptions have personal interactive-use rules; its open-platform service has separate product agreements. Fettle does not represent these providers or guarantee their regulatory filings, approvals or suitability for every use.</p>
+      <p>Aggregators such as OpenRouter also involve the upstream provider of the selected model. If you configure a proxy or custom address, review that recipient and its policies.</p>
+
+      <h2>2. When requests leave your device</h2>
+      <ul>
+        <li>Authorization, credential renewal, loading model lists and connection tests contact the provider. Model-list and connection-test requests do not read or send HealthKit data.</li>
+        <li>Submitting a question sends the question, required conversation context and attached images. Health summaries prepared by the app also require health-summary permission.</li>
+        <li>Ongoing permission can be reused for the same receiving connection. Withdraw it under Settings → AI Data Permissions.</li>
+        <li>After web authorization, Ask AI can search general information through Bing, literature through Europe PMC, and read related websites. The AI generates search terms from conversations and available health summaries; terms may include personal information or health measurements. These services receive the relevant query or page request, and retrieved content can enter the AI request. Reset this choice under Settings → AI Data Permissions → Reset Web Authorization.</li>
+      </ul>
+      <p>Recipients also receive authentication or account information needed for the connection and ordinary network information such as your IP address. Their applicable policies govern retention, training use, processing locations and deletion.</p>
+
+      <h2>3. Local records, sharing and deletion</h2>
+      <p>Fettle keeps local conversations, photos, health-related records, usage statistics and diagnostics. API keys and authorization credentials are stored in Keychain. A recipient you choose when exporting or sharing receives a copy. Manage local conversation deletion, credential removal, remote authorization revocation and deletion of a provider's existing data separately.</p>
+      <p>System backups and copies you saved also need separate management; Keychain credentials can remain after uninstallation. See the <a href="../privacy/#en">Privacy Policy</a> for the full scope.</p>
+
+      <h2>4. Using AI answers</h2>
+      <p>AI answers may be incorrect, incomplete or based on sources that do not apply to you. Check the sources. Answers provide health information and lifestyle reference and do not replace professional diagnosis, treatment or emergency care.</p>
+    </section>
+  </main>
+</body>
+</html>

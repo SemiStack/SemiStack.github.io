@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fettle Privacy Policy · 隐私政策</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <main>
+    <p><a href="#en">English</a> · <a href="#zh" lang="zh-CN">中文</a></p>
+    <section id="en" lang="en" aria-labelledby="en-title">
+      <h1 id="en-title">Fettle Privacy Policy</h1>
+      <p class="meta">Effective: June 21, 2026 · Last updated: December 3, 2026</p>
+      <p class="notice">Fettle processes and saves health information and conversations on your iPhone. When you choose cloud AI, authorize web access, or share content, data leaves your device for the relevant recipient. The developer does not operate a backend that receives or relays your health information or AI conversations.</p>
+
+      <h2>1. Health information and your choices</h2>
+      <p>With your permission, Fettle reads Apple Health (HealthKit) information such as sleep, heart rate, HRV, breathing and activity to show health summaries, scores and trends. Ask AI may request additional health permissions for your question. You can manage Apple Health access in iOS settings.</p>
+      <p>Fettle does not use HealthKit data for advertising or marketing, sell it, or provide it to data brokers. The app sends prepared health summaries to AI services with your consent; it does not send the complete list of raw HealthKit samples. Text and images you choose to submit may themselves contain personal or health information.</p>
+
+      <h2>2. Information saved on your device</h2>
+      <ul>
+        <li>Health caches, organized history, scores and other derived records used for display and calculations.</li>
+        <li>Ask AI questions, answers, conversation context, health summaries, references and related conversation records.</li>
+        <li>Photos you attach, their thumbnails and attachment details.</li>
+        <li>Provider connections, preferences, consent decisions and usage statistics reported by providers.</li>
+        <li>Local diagnostic logs and crash reports used to investigate problems.</li>
+        <li>API keys and authorization credentials stored in the iOS Keychain.</li>
+      </ul>
+      <p>Some settings and health-derived caches may also remain in system backups. Keep this in mind when managing device backups or restoring an older backup. Copies you export, share or save to Photos are managed separately from the app's own storage.</p>
+
+      <h2>3. Cloud AI requests and authorization</h2>
+      <p>When you send a question or image, Fettle sends that content and the conversation context needed for the request to your selected connection. This can include earlier messages, relevant summaries and retrieved references. Before sending health summaries prepared from Apple Health, the app asks for permission for that connection. You can allow a request once or choose ongoing permission; ongoing permission does not require a new prompt for every request.</p>
+      <p>You can withdraw ongoing health-summary permission under Settings → AI Data Permissions. Permission is associated with the receiving connection; changing that recipient requires authorization again. Withdrawing permission prevents future authorized use of that permission and does not retrieve data already sent.</p>
+      <p>Requests go from your device to the configured service, without a developer-operated relay. If you use an aggregator such as OpenRouter, the selected upstream model provider may also receive the content. A proxy or a connection address you configure introduces its own operator as a recipient. Review that recipient before sending sensitive information.</p>
+      <p>The providers you can add depend on your App Store region. The app uses the App Store region, not your location or IP address; on first launch, before the App Store region is available, the list temporarily follows your device region setting. On the China mainland App Store you can add Doubao (Volcano Engine Ark), Qwen (Alibaba Cloud Model Studio), DeepSeek and Kimi Code; in other regions you can add OpenAI, Anthropic, Google Gemini, OpenRouter, xAI and Kimi Code. After a region change, connections that are not offered in the current region are hidden but not deleted, and they stop receiving requests until you return to a region that offers them.</p>
+      <p>The current provider choices are:</p>
+      <ul>
+        <li>Doubao / Volcano Engine Ark — <a href="https://www.volcengine.com/docs/6256/64902">privacy policy</a></li>
+        <li>Qwen / Alibaba Cloud Model Studio — <a href="https://help.aliyun.com/zh/model-studio/privacy-notice">privacy notice</a></li>
+        <li>DeepSeek — <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html">privacy policy</a></li>
+        <li>OpenAI — <a href="https://openai.com/policies/privacy-policy/">privacy policy</a></li>
+        <li>Anthropic — <a href="https://www.anthropic.com/legal/privacy">privacy policy</a></li>
+        <li>Google Gemini — <a href="https://policies.google.com/privacy">privacy policy</a></li>
+        <li>OpenRouter — <a href="https://openrouter.ai/privacy">privacy policy</a></li>
+        <li>xAI — <a href="https://x.ai/legal/privacy-policy">privacy policy</a></li>
+        <li>Kimi Code / Moonshot AI — <a href="https://www.kimi.com/user/agreement/userprivacy?version=v2">privacy policy</a></li>
+      </ul>
+      <p>Retention, model training, processing locations and deletion rights depend on the service, your account and its applicable terms. API and subscription products may have different rules. Fettle does not control or guarantee a provider's handling of data after receipt. See also <a href="../ai-compliance/#en">AI services and data</a>.</p>
+
+      <h2>4. Account connections, model lists and renewal</h2>
+      <p>Depending on the provider, you can use an API key or sign in through the provider's authorization flow. Passwords entered on the provider's sign-in page go to that provider; Fettle stores the credentials returned for the connection in the iOS Keychain.</p>
+      <p>Signing in, renewing an authorization, loading the model list and testing a connection can contact the provider even when you are not asking a health question. These requests carry the authentication or account information needed for the action, together with ordinary network information such as your IP address and request metadata. Model-list and connection-test requests do not read or send your HealthKit data.</p>
+      <p>When you have signed in to OpenAI with a ChatGPT account, loading the model list may also look up the current Codex release version from the npm registry (registry.npmjs.org), at most once a day, so that newer models are included. This request contains no account, health or conversation data; npm receives ordinary network information such as your IP address.</p>
+
+      <h2>5. Web search and page reading</h2>
+      <p>After you authorize web access, Ask AI can send search terms to Bing for general search or Europe PMC for literature search, and request content from the websites it reads. Those services and websites receive the relevant queries or page requests and ordinary network information. The AI generates search terms from the conversation and available health summaries. Those terms may include personal information or health measurements. Retrieved content and references can be included in the request to your chosen AI service.</p>
+      <p>Web permission can be reused; the app does not ask separately for every search. You can reset it under Settings → AI Data Permissions → Reset Web Authorization. If you do not want search terms sent to search services, decline web access. The relevant service policies apply, including the <a href="https://www.microsoft.com/en-us/privacy/privacystatement">Microsoft Privacy Statement</a> and <a href="https://www.ebi.ac.uk/about/terms-of-use/">EMBL-EBI terms of use</a>.</p>
+
+      <h2>6. Camera, photos and sharing</h2>
+      <p>The camera is used when you choose to take a photo for Ask AI. The system photo picker lets you choose existing photos to attach. Saving a conversation image to Photos requires the appropriate permission. An image included in a submitted conversation is sent to the selected AI service.</p>
+      <p>If you export or share a conversation, image or diagnostic package, the app or recipient you choose receives that copy. Saving to Photos or another app may also involve that app's own synchronization and backup settings.</p>
+
+      <h2>7. Diagnostics and support</h2>
+      <p>Diagnostic logging is on by default and saved locally. Under Settings → Diagnostic Logs, you can turn off Record Diagnostic Logs, export a complete diagnostic package or clear diagnostic data. Turning off runtime logging does not disable crash capture.</p>
+      <p>A diagnostic package includes logs, device and app state, and crash reports. A complete export also includes original crash records, which may contain context from the time of the failure. Share it only with recipients you trust. Fettle does not automatically upload these packages to the developer. If you allow Apple to share system diagnostics, Apple may provide reports to the developer under its own policies.</p>
+      <p>If you contact support or send us a diagnostic package, we receive the contact details and content you choose to provide and use them to handle your request. There is no in-app advertising or third-party usage analytics service.</p>
+
+      <h2>8. Retention and deletion</h2>
+      <ul>
+        <li>Delete individual conversations or clear conversation history in Ask AI. Associated attachments are cleaned up when no saved conversation still references them.</li>
+        <li>Usage statistics and diagnostic records are stored separately. Clear diagnostics under Settings → Diagnostic Logs.</li>
+        <li>Use Clear and Reorganize on the local history page to remove the managed organized history and rebuild it from Apple Health. This does not delete the source data in Apple Health.</li>
+        <li>In provider settings, delete an API key, sign out or delete a connection to remove its local credentials. Follow any incomplete-deletion message shown by the app.</li>
+        <li>Withdraw health-summary permission or reset web authorization under Settings → AI Data Permissions. Previously saved summaries and conversations need to be managed separately.</li>
+      </ul>
+      <p>Deleting the app removes its app-container data, but Keychain credentials can remain after uninstallation. Before uninstalling, remove credentials in the app if you no longer want to keep them. To revoke remote access, revoke the key or authorization in the provider's account controls as well.</p>
+      <p>Uninstalling does not remove earlier system backups, copies you exported or shared, images saved to Photos, or data already received by a service provider. Manage those copies or request deletion from the relevant recipient.</p>
+
+      <h2>9. Minors</h2>
+      <p>Minors should use Fettle with a guardian's guidance and follow the age requirements of any connected service. Guardians should help review health permissions and content sent outside the device.</p>
+
+      <h2>10. Health information disclaimer</h2>
+      <p>Fettle and its AI answers provide health information and lifestyle reference. They do not replace professional diagnosis, treatment or emergency care. Consult a qualified clinician when you need medical advice.</p>
+
+      <h2>11. Policy updates</h2>
+      <p>We will publish changes on this page and update the date above. Access to health information and optional external services remains subject to the permissions and choices described here.</p>
+
+      <h2>12. Contact</h2>
+      <p>For privacy questions or requests concerning information you sent to us, contact <a href="mailto:support@semistack.dev">support@semistack.dev</a>. Please avoid including unnecessary personal or health information in a support request.</p>
+    </section>
+
+    <hr>
+
+    <section id="zh" lang="zh-CN" aria-labelledby="zh-title">
+      <h1 id="zh-title">Fettle 隐私政策</h1>
+      <p class="meta">生效日期：2026-06-21　更新日期：2026-12-03</p>
+      <p class="notice">Fettle 会在你的 iPhone 上处理和保存健康信息与会话。你选择云端 AI、授权联网或主动分享时，相关数据会离开设备并发送给对应接收方。开发者不运营接收或中转健康信息与 AI 对话的后台。</p>
+
+      <h2>1. 健康信息与自主选择</h2>
+      <p>Fettle 在你授权后读取 Apple 健康（HealthKit）中的睡眠、心率、HRV、呼吸和活动等信息，用于展示摘要、分数与趋势。Ask AI 可能根据你的问题申请额外的健康数据读取权限。你可以在 iOS 设置中管理 Apple 健康授权。</p>
+      <p>Fettle 不会把 HealthKit 数据用于广告、营销、出售或提供给数据经纪人。App 经你同意后向 AI 服务发送整理后的健康摘要，不会发送完整的 HealthKit 原始样本列表。你主动提交的文字和图片本身也可能包含个人或健康信息。</p>
+
+      <h2>2. 保存在设备上的信息</h2>
+      <ul>
+        <li>用于展示与计算的健康缓存、已整理历史、分数和其他衍生记录。</li>
+        <li>Ask AI 的问题、回答、会话上下文、健康摘要、引用来源及相关会话记录。</li>
+        <li>你添加的照片、缩略图和附件信息。</li>
+        <li>服务商连接、偏好设置、授权选择和服务商返回的用量统计。</li>
+        <li>用于排查问题的本机诊断日志和崩溃报告。</li>
+        <li>保存在 iOS Keychain 中的 API Key 和登录授权凭据。</li>
+      </ul>
+      <p>部分设置和健康衍生缓存也可能保留在系统备份中。管理设备备份或恢复旧备份时，请一并考虑这些内容。你主动导出、分享或保存到相册的副本，由对应位置单独管理。</p>
+
+      <h2>3. 云端 AI 请求与授权</h2>
+      <p>发送问题或图片时，Fettle 会把这些内容和完成请求所需的会话上下文交给你选择的连接，其中可能包含先前消息、相关摘要和检索到的引用。发送从 Apple 健康整理出的健康摘要前，App 会针对该连接询问你。你可以选择“本次允许”或“始终允许”；持续授权期间不会每次请求都重新弹框。</p>
+      <p>你可以在“设置 → AI 数据授权”撤回持续的云端健康摘要授权。授权与接收连接关联；接收方改变后需要重新授权。撤回会停止之后使用该授权发送数据，已经发出的内容仍需向接收方管理或删除。</p>
+      <p>请求由设备发往配置的服务，不经过开发者中转后台。使用 OpenRouter 等聚合服务时，实际处理模型的上游服务商也可能收到内容。你配置的代理或连接地址还会涉及相应运营者，请在发送敏感信息前核对接收方。</p>
+      <p>可添加的服务商按你的 App Store 地区显示，App 按 App Store 地区判断，不使用定位或 IP 地址；首次打开、尚未取得 App Store 地区时，会暂按设备的系统地区设置显示。中国大陆 App Store 可添加豆包（火山方舟）、通义千问（阿里云百炼）、DeepSeek 和 Kimi Code；其他地区可添加 OpenAI、Anthropic、Google Gemini、OpenRouter、xAI 和 Kimi Code。切换地区后，当前地区不提供的连接会被隐藏但不会删除，在回到提供该服务商的地区之前也不会再收到请求。</p>
+      <p>当前提供以下服务商连接：</p>
+      <ul>
+        <li>豆包 / 火山方舟——<a href="https://www.volcengine.com/docs/6256/64902">隐私政策</a></li>
+        <li>通义千问 / 阿里云百炼——<a href="https://help.aliyun.com/zh/model-studio/privacy-notice">隐私说明</a></li>
+        <li>DeepSeek——<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html">隐私政策</a></li>
+        <li>OpenAI——<a href="https://openai.com/policies/privacy-policy/">隐私政策</a></li>
+        <li>Anthropic——<a href="https://www.anthropic.com/legal/privacy">隐私政策</a></li>
+        <li>Google Gemini——<a href="https://policies.google.com/privacy">隐私政策</a></li>
+        <li>OpenRouter——<a href="https://openrouter.ai/privacy">隐私政策</a></li>
+        <li>xAI——<a href="https://x.ai/legal/privacy-policy">隐私政策</a></li>
+        <li>Kimi Code / 月之暗面——<a href="https://www.kimi.com/user/agreement/userprivacy?version=v2">隐私政策</a></li>
+      </ul>
+      <p>数据保留、模型训练、处理地区和删除方式，取决于具体服务、你的账户及适用条款。API 与订阅产品可能适用不同规则。Fettle 无法控制或保证服务商收到数据后的处理方式。另见<a href="../ai-compliance/#zh">AI 服务与数据说明</a>。</p>
+
+      <h2>4. 登录连接、模型列表与授权续期</h2>
+      <p>根据服务商，你可以使用 API Key，或通过服务商的授权流程登录。在服务商登录页输入的密码由该服务商接收；Fettle 将连接返回的授权凭据保存在 iOS Keychain 中。</p>
+      <p>登录、授权续期、获取模型列表和测试连接，也会联系服务商，不限于你提问的时候。这些请求会携带完成相应操作所需的认证或账户信息，以及 IP 地址、请求信息等常规网络数据。模型列表和连接测试不会读取或发送你的 HealthKit 数据。</p>
+      <p>用 ChatGPT 账号登录 OpenAI 后，获取模型列表时还可能向 npm（registry.npmjs.org）查询 Codex 的最新正式版本号，每天最多一次，以便列出较新的模型。这个请求不包含账户、健康或对话数据；npm 会收到 IP 地址等常规网络信息。</p>
+
+      <h2>5. 联网搜索与网页读取</h2>
+      <p>获得联网授权后，Ask AI 可以向 Bing 发送一般搜索词、向 Europe PMC 发送文献搜索词，并请求它所读取的网站内容。搜索服务和目标网站会收到相应查询或页面请求，以及常规网络信息。AI 会根据对话内容和可用的健康摘要生成搜索词，其中可能包含个人信息或健康数值。检索内容和引用也可能随后进入你选择的 AI 服务请求。</p>
+      <p>联网授权可以重复使用，App 不会为每次搜索单独询问。你可以在“设置 → AI 数据授权 → 重置联网授权”重置选择。如果不希望搜索词发送给搜索服务，请拒绝联网。相关服务按自己的规则处理数据，包括<a href="https://www.microsoft.com/en-us/privacy/privacystatement">微软隐私声明</a>和 <a href="https://www.ebi.ac.uk/about/terms-of-use/">EMBL-EBI 使用条款</a>。</p>
+
+      <h2>6. 相机、照片与分享</h2>
+      <p>相机用于你主动为 Ask AI 拍照；系统照片选择器用于选择已有照片作为附件。把对话图片保存到相册时，需要相应权限。随问题提交的图片会发送给所选 AI 服务。</p>
+      <p>你主动导出或分享会话、图片或诊断包时，所选 App 或接收方会获得这份副本。保存到相册或其他 App 的内容，还可能受它们各自的同步与备份设置影响。</p>
+
+      <h2>7. 诊断与支持</h2>
+      <p>诊断日志默认开启并保存在本机。你可以在“设置 → 诊断日志”关闭“记录诊断日志”、导出完整诊断包或清空诊断数据。关闭运行日志后，崩溃捕获仍然保留。</p>
+      <p>诊断包包含运行日志、设备和应用状态及崩溃报告。完整导出也包含原始崩溃记录，其中可能带有故障发生时的上下文，请仅分享给你信任的接收方。Fettle 不会自动把诊断包上传给开发者。如果你允许 Apple 分享系统诊断信息，Apple 可能按其政策向开发者提供报告。</p>
+      <p>你联系支持或把诊断包发送给我们时，我们会收到你主动提供的联系方式和内容，并用于处理你的请求。App 没有内置广告或第三方使用情况统计服务。</p>
+
+      <h2>8. 数据保留与删除</h2>
+      <ul>
+        <li>在 Ask AI 删除单条会话或清空会话历史；没有其他已保存会话引用的关联附件会被清理。</li>
+        <li>用量统计和诊断记录独立保存；诊断数据可以在“设置 → 诊断日志”清空。</li>
+        <li>“本机整理数据”页面的“清除并重新整理”会移除其管理的已整理历史，再从 Apple 健康重建；不会删除 Apple 健康中的源数据。</li>
+        <li>在服务商设置中删除 API Key、退出登录或删除连接，移除本机相应凭据；如 App 提示删除未完成，请按提示处理。</li>
+        <li>在“设置 → AI 数据授权”撤回健康摘要授权或重置联网授权；先前保存的摘要和会话需另行管理。</li>
+      </ul>
+      <p>删除 App 会移除其应用容器中的数据，但 iOS Keychain 中的凭据可能在卸载后保留。如果不再需要这些凭据，请先在 App 内移除；要撤销远端访问，还应到服务商账户中撤销对应的密钥或授权。</p>
+      <p>卸载不会删除已有系统备份、你导出或分享的副本、已保存到相册的图片，也不会删除服务商已经收到的数据。这些内容需要在对应位置管理，或向接收方申请删除。</p>
+
+      <h2>9. 未成年人</h2>
+      <p>未成年人应在监护人指导下使用 Fettle，并遵守所连接服务的年龄要求。监护人应协助审阅健康权限及将要发出设备的内容。</p>
+
+      <h2>10. 健康信息说明</h2>
+      <p>Fettle 和 AI 回答用于健康信息解释与生活方式参考，不能替代专业诊断、治疗或急救。有医疗问题时，请咨询合格的医疗专业人员。</p>
+
+      <h2>11. 政策更新</h2>
+      <p>本政策变更时，我们会更新此页面及上方日期。健康信息的读取和可选外部服务，仍遵循本政策说明的权限与自主选择。</p>
+
+      <h2>12. 联系我们</h2>
+      <p>如有隐私问题，或需处理你主动发送给我们的信息，请联系 <a href="mailto:support@semistack.dev">support@semistack.dev</a>。联系支持时，请避免附上不必要的个人或健康信息。</p>
+    </section>
+  </main>
+</body>
+</html>
